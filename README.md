@@ -66,6 +66,7 @@ A curated list of **awesome tools, libraries, and resources** related to program
 |----------------|------------------------------------------------------------------------------------------------------|------------------------------------------------------|
 | ![Python](https://img.shields.io/badge/-Python-blue?logo=python&logoColor=white)      | [IFC OpenShell](http://ifcopenshell.org/)            | A library for parsing and editing IFC files.         |
 | ![C#](https://img.shields.io/badge/-C%23-green?logo=csharp&logoColor=white)         | [Revit API](https://help.autodesk.com/view/RVT/2024/ENU/?guid=Revit_API_Revit_API_Developers_Guide_html) | Customize and extend Revit for BIM workflows with Autodesk's official API. |
+| ![Python](https://img.shields.io/badge/-Python-blue?logo=python&logoColor=white)      | [Structural CAD Analyzer](https://github.com/serhanapak/pafta_araci) | Reviews columns, beams, wall candidates and grid lines in structural DXF and DWG plans. |
 
 ---
 
